@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+}
+
+.the-cv {
+    max-width: 860px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.cot-trai {
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.cot-trai h1 {
+    font-size: 22px;
+    margin: 0 0 6px;
+    text-align: center;
+}
+
+.chuc-danh {
+    font-size: 14px;
+    color: #dbeafe;
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+.thong-tin-lien-he {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
+.thong-tin-lien-he li {
+    margin-bottom: 12px;
+}
+
+.cot-phai {
+    padding: 28px 32px;
+    color: #334155;
+}
+
+.muc-cv {
+    margin-bottom: 22px;
+}
+
+.cot-phai h3 {
+    color: #1565C0;
+    border-bottom: 2px solid #e3ebf5;
+    padding-bottom: 6px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.cot-phai p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 14.5px;
+}
+
+.danh-sach-chip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chip {
+    background-color: #eff6ff;
+    color: #1565C0;
+    border: 1px solid #bfdbfe;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.lien-ket a {
+    color: #1565C0;
+    text-decoration: underline;
+}

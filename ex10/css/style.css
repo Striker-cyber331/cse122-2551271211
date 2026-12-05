@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+}
+
+.the-form {
+    max-width: 660px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+    color: #ccfbf1;
+}
+
+.noi-dung-form {
+    padding: 24px 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.dong-2-cot .nhom-nhap {
+    margin-bottom: 0;
+}
+
+.nhom-nhap label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0f172a;
+}
+
+.nhom-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 12px 0 20px;
+    font-size: 14px;
+    color: #334155;
+}
+
+.nhom-nut {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.btn-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
